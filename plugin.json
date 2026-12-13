@@ -1,0 +1,21 @@
+{
+  "name": "web-development-master-skills",
+  "displayName": "Web Development Master Skills",
+  "version": "2.0.0",
+  "description": "An upgraded set of 11 coordinated skills for web design, frontend/backend engineering, accessibility, testing, web quality, and controlled skill self-maintenance.",
+  "author": {
+    "name": "Custom skill package"
+  },
+  "keywords": [
+    "web-development",
+    "ui-ux",
+    "frontend",
+    "backend",
+    "accessibility",
+    "testing",
+    "performance",
+    "skill-engineering",
+    "skill-upgrade",
+    "quality-assurance"
+  ]
+}
